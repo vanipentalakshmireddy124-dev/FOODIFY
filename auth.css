@@ -1,0 +1,235 @@
+.auth-page {
+    min-height: 100vh;
+}
+
+.auth-container {
+    width: min(1120px, 88%);
+    min-height: calc(100vh - 83px);
+    margin: 0 auto;
+    padding: 48px 0;
+    display: grid;
+    grid-template-columns: minmax(340px, 0.85fr) minmax(380px, 1.15fr);
+    align-items: center;
+    gap: clamp(45px, 8vw, 110px);
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 22px 0;
+}
+
+.auth-back {
+    display: inline-block;
+    margin-bottom: 38px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 160ms ease;
+}
+
+.auth-back:hover {
+    color: var(--orange);
+}
+
+.auth-box > .eyebrow {
+    margin-bottom: 13px;
+}
+
+.auth-box h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(39px, 4vw, 53px);
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    line-height: 1.12;
+}
+
+.auth-intro {
+    margin: 14px 0 25px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.auth-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-box label,
+.feedback-card label {
+    margin: 12px 0 7px;
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.auth-box input,
+.auth-box select,
+.feedback-card input,
+.feedback-card select,
+.feedback-card textarea,
+#foodForm input {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 13px;
+    border: 1px solid #e6e2da;
+    border-radius: 5px;
+    outline: none;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12px;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.auth-box input:focus,
+.auth-box select:focus,
+.feedback-card input:focus,
+.feedback-card select:focus,
+.feedback-card textarea:focus,
+#foodForm input:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(233, 113, 66, 0.12);
+}
+
+.form-button {
+    min-height: 48px;
+    margin-top: 21px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--green);
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 160ms ease, transform 160ms ease;
+}
+
+.form-button:hover {
+    transform: translateY(-1px);
+    background: #20392a;
+}
+
+.form-button span {
+    color: #f0b37e;
+    font-size: 17px;
+}
+
+.auth-link {
+    margin-top: 21px;
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+}
+
+.auth-link a {
+    color: var(--orange);
+    font-weight: 700;
+}
+
+.auth-aside {
+    position: relative;
+    min-height: 540px;
+    overflow: hidden;
+    border-radius: 7px;
+    background: #304d3c;
+}
+
+.auth-aside::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 35, 27, 0.78), rgba(20, 35, 27, 0.04) 85%);
+    content: "";
+}
+
+.auth-aside img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.auth-aside-content {
+    position: relative;
+    z-index: 1;
+    max-width: 400px;
+    padding: 42px;
+    color: white;
+}
+
+.auth-aside-content .eyebrow {
+    margin-bottom: 14px;
+    color: #f3bb91;
+}
+
+.auth-aside-content h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(32px, 4vw, 47px);
+    font-weight: 600;
+    letter-spacing: -1px;
+    line-height: 1.13;
+}
+
+.auth-aside-content h2 em {
+    color: #f3bb91;
+}
+
+.auth-aside-content > p:last-child {
+    max-width: 300px;
+    margin-top: 14px;
+    color: rgba(255, 255, 255, 0.81);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .auth-container {
+        width: min(560px, 90%);
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .auth-box {
+        max-width: none;
+    }
+
+    .auth-back {
+        margin-bottom: 26px;
+    }
+
+    .auth-aside {
+        min-height: 260px;
+    }
+
+    .auth-aside-content {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-container {
+        width: 88%;
+        padding: 28px 0 40px;
+    }
+
+    .auth-box h1 {
+        font-size: 40px;
+    }
+
+    .auth-aside {
+        min-height: 230px;
+    }
+
+    .auth-aside-content {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,92 @@
+.feedback-container {
+    padding-top: 55px;
+    padding-bottom: 80px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(250px, 0.65fr);
+    align-items: center;
+    gap: clamp(35px, 8vw, 100px);
+}
+
+.feedback-card {
+    max-width: 570px;
+    padding: 32px;
+    border: 1px solid rgba(32, 53, 44, 0.08);
+    border-radius: 6px;
+    background: white;
+    box-shadow: 0 15px 40px rgba(32, 53, 44, 0.06);
+}
+
+.feedback-card h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(38px, 5vw, 52px);
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+}
+
+.feedback-intro {
+    max-width: 410px;
+    margin: 12px 0 22px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.feedback-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.feedback-card label {
+    margin-top: 13px;
+}
+
+.feedback-card textarea {
+    min-height: 105px;
+    resize: vertical;
+}
+
+.feedback-card .form-button {
+    width: 100%;
+}
+
+.feedback-note {
+    padding: 20px 0;
+}
+
+.feedback-note > span {
+    color: #d3a850;
+    font-size: 42px;
+}
+
+.feedback-note h2 {
+    margin-top: 9px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.feedback-note p {
+    max-width: 270px;
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+    .feedback-container {
+        max-width: 560px;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .feedback-card {
+        padding: 25px 20px;
+    }
+
+    .feedback-note {
+        display: none;
+    }
+}

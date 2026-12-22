@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODIFY | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">food<span>ify</span><i>.</i></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="orders.html">My Orders</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+            <div class="nav-actions"><a class="cart-link" href="cart.html">Cart <span aria-hidden="true">↗</span></a></div>
+        </nav>
+    </header>
+    <main class="profile-container page-shell">
+        <p class="eyebrow">YOUR FOODIFY ACCOUNT</p>
+        <h1>My profile</h1>
+        <section class="profile-card">
+            <div class="profile-icon" aria-hidden="true">F</div>
+            <h2 id="profileName">Customer Name</h2>
+            <p id="profileEmail">customer@email.com</p>
+            <hr>
+            <h3>Account details</h3>
+            <p><strong>Name</strong><span id="name"></span></p>
+            <p><strong>Email</strong><span id="email"></span></p>
+            <button type="button" onclick="customerLogout()">Log out</button>
+            <a href="menu.html">Back to menu <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <script src="profile.js"></script>
+</body>
+</html>

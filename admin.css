@@ -1,0 +1,218 @@
+.dashboard {
+    padding-top: 45px;
+    padding-bottom: 80px;
+}
+
+.dashboard-heading {
+    margin-bottom: 24px;
+}
+
+.dashboard-heading h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(32px, 4vw, 43px);
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.dashboard-heading > p:last-child {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.stats {
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.stat-card {
+    position: relative;
+    min-height: 125px;
+    padding: 21px;
+    border: 1px solid rgba(32, 53, 44, 0.08);
+    border-radius: 6px;
+    background: white;
+}
+
+.stat-icon {
+    position: absolute;
+    top: 17px;
+    right: 18px;
+    color: var(--orange);
+    font-size: 20px;
+}
+
+.stat-card h2 {
+    margin-top: 12px;
+    color: var(--green);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+}
+
+.stat-card p {
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.dashboard-panel {
+    margin-top: 16px;
+    padding: 23px;
+    border: 1px solid rgba(32, 53, 44, 0.08);
+    border-radius: 6px;
+    background: white;
+}
+
+.panel-heading {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.panel-heading .eyebrow {
+    margin-bottom: 5px;
+}
+
+.panel-heading h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+#foodForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+#foodForm .form-button {
+    margin-top: 0;
+}
+
+.subheading {
+    margin: 24px 0 12px;
+    font-size: 12px;
+}
+
+.admin-card {
+    margin: 10px 0;
+    padding: 16px;
+    border: 1px solid #eeeae2;
+    border-radius: 5px;
+    background: #fffdfa;
+}
+
+.admin-card h3 {
+    margin: 5px 0 9px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 15px;
+}
+
+.admin-card p {
+    margin: 7px 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.admin-card label {
+    display: block;
+    margin-top: 12px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.admin-card select {
+    width: 100%;
+    max-width: 250px;
+    min-height: 39px;
+    margin-top: 7px;
+    padding: 8px;
+    border: 1px solid #e6e2da;
+    border-radius: 4px;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+    font-size: 11px;
+}
+
+.food-admin-card {
+    margin: 9px 0;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid #eeeae2;
+    border-radius: 5px;
+}
+
+.food-admin-card img {
+    width: 68px;
+    height: 58px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.food-admin-card div {
+    flex: 1;
+}
+
+.food-admin-card h3 {
+    margin-bottom: 4px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 14px;
+}
+
+.food-admin-card p {
+    margin: 4px 0;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.food-admin-card button {
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 4px;
+    background: #fff1ed;
+    color: #b85945;
+    cursor: pointer;
+    font: inherit;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.food-admin-card button:hover {
+    background: #ffe3dc;
+}
+
+@media (max-width: 650px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        min-height: 95px;
+    }
+
+    #foodForm {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-panel {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 440px) {
+    .food-admin-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .food-admin-card button {
+        margin-left: 82px;
+    }
+}

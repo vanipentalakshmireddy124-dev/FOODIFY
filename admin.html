@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODIFY | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header class="site-header admin-header">
+        <nav class="navbar" aria-label="Admin navigation">
+            <a class="logo" href="index.html">food<span>ify</span><i>.</i><small>ADMIN</small></a>
+            <div class="nav-links"><a href="index.html">Back to store</a></div>
+            <div class="nav-actions">
+                <h2 id="ownerWelcome"></h2>
+                <button class="logout-button" type="button" onclick="ownerLogout()">Log out</button>
+            </div>
+        </nav>
+    </header>
+    <main class="dashboard page-shell">
+        <div class="dashboard-heading">
+            <p class="eyebrow">OVERVIEW</p>
+            <h1>Restaurant dashboard</h1>
+            <p>Keep an eye on orders, menu items, and customer feedback.</p>
+        </div>
+        <div class="stats">
+            <div class="stat-card"><span class="stat-icon" aria-hidden="true">↗</span><h2 id="totalOrders">0</h2><p>Total orders</p></div>
+            <div class="stat-card"><span class="stat-icon" aria-hidden="true">♡</span><h2 id="totalFeedback">0</h2><p>Customer feedback</p></div>
+            <div class="stat-card"><span class="stat-icon" aria-hidden="true">₹</span><h2 id="totalRevenue">₹0</h2><p>Total revenue</p></div>
+        </div>
+        <section class="dashboard-panel">
+            <div class="panel-heading"><div><p class="eyebrow">THE MENU</p><h2>Manage food</h2></div></div>
+            <form id="foodForm">
+                <input type="text" id="foodName" placeholder="Food name" required>
+                <input type="number" id="foodPrice" placeholder="Price (₹)" min="1" required>
+                <input type="text" id="foodCategory" placeholder="Category (pizza, burger, pasta)" required>
+                <input type="url" id="foodImage" placeholder="Food image URL" required>
+                <button class="form-button" type="submit">Add food <span aria-hidden="true">+</span></button>
+            </form>
+            <h3 class="subheading">Available food items</h3>
+            <div id="adminFoodList"></div>
+        </section>
+        <section class="dashboard-panel">
+            <div class="panel-heading"><div><p class="eyebrow">FULFILMENT</p><h2>Customer orders</h2></div></div>
+            <div id="adminOrders"></div>
+        </section>
+        <section class="dashboard-panel">
+            <div class="panel-heading"><div><p class="eyebrow">WHAT PEOPLE SAY</p><h2>Customer feedback</h2></div></div>
+            <div id="adminFeedback"></div>
+        </section>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>

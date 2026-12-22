@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODIFY | Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-page">
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">food<span>ify</span><i>.</i></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+            </div>
+            <div class="nav-actions"><a class="cart-link" href="register.html">Create account <span aria-hidden="true">→</span></a></div>
+        </nav>
+    </header>
+    <main class="auth-container">
+        <section class="auth-box">
+            <a class="auth-back" href="index.html">← Back to Foodify</a>
+            <p class="eyebrow">WELCOME BACK</p>
+            <h1>Good to see<br>you again.</h1>
+            <p class="auth-intro">Sign in to find your next favourite meal.</p>
+            <form id="loginForm">
+                <label for="loginRole">Login as</label>
+                <select id="loginRole" required>
+                    <option value="">Choose account type</option>
+                    <option value="customer">Customer</option>
+                    <option value="owner">Restaurant owner</option>
+                </select>
+                <label for="email">Email address</label>
+                <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" required>
+                <button class="form-button" type="submit">Login <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="auth-link">New to Foodify? <a href="register.html">Create an account</a></p>
+        </section>
+        <aside class="auth-aside">
+            <div class="auth-aside-content">
+                <p class="eyebrow">A SEAT AT OUR TABLE</p>
+                <h2>Every good day<br>starts with <em>good food.</em></h2>
+                <p>Pick something delicious and make today a little brighter.</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Colorful fresh meal served in a bowl">
+        </aside>
+    </main>
+    <script src="auth.js"></script>
+</body>
+</html>

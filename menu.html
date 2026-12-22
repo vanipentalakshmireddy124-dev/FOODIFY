@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODIFY | Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">food<span>ify</span><i>.</i></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a class="active" href="menu.html">Menu</a>
+                <a href="orders.html">My Orders</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+            <div class="nav-actions">
+                <a class="login-link" href="profile.html">My Profile</a>
+                <a class="cart-link" href="cart.html">Cart <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+    </header>
+    <main class="menu-section page-shell">
+        <p class="eyebrow">MADE FOR YOUR CRAVINGS</p>
+        <h1>Find your <em>favourite.</em></h1>
+        <p class="page-intro">Fresh picks, comfort classics, and something sweet to finish.</p>
+        <label class="search-wrap" for="searchInput"><span aria-hidden="true">⌕</span><input type="search" id="searchInput" placeholder="Search the menu..." autocomplete="off"></label>
+        <div class="filter-buttons" aria-label="Filter menu by category">
+            <button type="button" class="selected" onclick="filterFood('All')">All</button>
+            <button type="button" onclick="filterFood('Pizza')">Pizza</button>
+            <button type="button" onclick="filterFood('Burger')">Burgers</button>
+            <button type="button" onclick="filterFood('Pasta')">Pasta</button>
+            <button type="button" onclick="filterFood('Dessert')">Desserts</button>
+        </div>
+        <div class="food-container" id="foodContainer"></div>
+    </main>
+    <script src="menu.js"></script>
+</body>
+</html>

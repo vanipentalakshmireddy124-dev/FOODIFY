@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODIFY | Feedback</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">food<span>ify</span><i>.</i></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="orders.html">My Orders</a>
+                <a class="active" href="feedback.html">Feedback</a>
+            </div>
+            <div class="nav-actions">
+                <a class="login-link" href="login.html">Log in</a>
+                <a class="cart-link" href="cart.html">Cart <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+    </header>
+    <main class="feedback-container page-shell">
+        <section class="feedback-card">
+            <p class="eyebrow">WE'RE ALL EARS</p>
+            <h1>Your thoughts<br><em>matter.</em></h1>
+            <p class="feedback-intro">Tell us how we did. Your feedback helps us make every bite better.</p>
+            <form id="feedbackForm">
+                <label for="customerName">Your name</label>
+                <input type="text" id="customerName" placeholder="Enter your name" required>
+                <label for="customerEmail">Email address</label>
+                <input type="email" id="customerEmail" placeholder="you@example.com" required>
+                <label for="rating">How was your experience?</label>
+                <select id="rating" required>
+                    <option value="">Choose a rating</option>
+                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ Very good</option>
+                    <option value="3">⭐⭐⭐ Good</option>
+                    <option value="2">⭐⭐ Fair</option>
+                    <option value="1">⭐ Could be better</option>
+                </select>
+                <label for="message">Your feedback</label>
+                <textarea id="message" placeholder="Tell us what you think..." required></textarea>
+                <button class="form-button" type="submit">Send feedback <span aria-hidden="true">→</span></button>
+            </form>
+        </section>
+        <aside class="feedback-note">
+            <span aria-hidden="true">✦</span>
+            <h2>Every note<br>makes us better.</h2>
+            <p>Thanks for taking a moment to share your experience with us.</p>
+        </aside>
+    </main>
+    <script src="feedback.js"></script>
+</body>
+</html>
